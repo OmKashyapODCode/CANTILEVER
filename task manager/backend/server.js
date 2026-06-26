@@ -12,7 +12,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: '*', // For development. Adjust for production Netlify URL.
+  origin: process.env.FRONTEND_URL || '*', // Defaults to all origins, or specific Netlify URL if set
   methods: ['GET', 'POST', 'PUT', 'DELETE'],
   allowedHeaders: ['Content-Type', 'Authorization']
 }));
