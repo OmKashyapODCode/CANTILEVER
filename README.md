@@ -12,15 +12,12 @@ This repository contains the projects completed during the **1-Month Web Develop
 
 ## Internship Details
 
-- **Intern Name:** Om Kashyap (OM)
-- **Internship ID:** Z7S0AFEHJC
 - **Role:** Web Development Intern
 - **Duration:** 1 Month (Starting June 1, 2026)
 - **Format:** Remote
 - **Status:** All deliverables completed and deployed.
 
 ### Internship Perks & Achievements
-- **Offer Letter Received** (ID: Z7S0AFEHJC)
 - **Hands-on Experience:** Built full-stack web applications using the MERN stack.
 - **Industry Networking & Mentorship**
 - **Eligible for Certificate & Letter of Recommendation (LOR)** upon successful review.
