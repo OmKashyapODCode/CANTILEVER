@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html, body {
+    overflow-x: hidden;
+  }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #f9fafb;
+    color: #111827;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-700 transition-colors duration-200 inline-block;
+  }
+  .btn-secondary {
+    @apply bg-white text-gray-900 border border-gray-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-50 transition-colors duration-200 inline-block;
+  }
+  .input-field {
+    @apply w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent transition-shadow duration-200 bg-white;
+  }
+}
+
+/* ── Quill editor ─────────────────────────────────────────── */
+.ql-container {
+  min-height: 300px;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 15px;
+}
+.ql-editor {
+  min-height: 300px;
+  line-height: 1.7;
+}
+
+/* ── Post content renderer ────────────────────────────────── */
+/* All rich HTML coming from the Quill editor / seed data    */
+.post-content {
+  font-size: 1.0625rem;   /* 17px */
+  line-height: 1.8;
+  color: #374151;         /* gray-700 */
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4,
+.post-content h5,
+.post-content h6 {
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.3;
+  margin-top: 2em;
+  margin-bottom: 0.6em;
+}
+.post-content h1 { font-size: 2rem; }
+.post-content h2 { font-size: 1.5rem; border-bottom: 1px solid #f3f4f6; padding-bottom: 0.4em; }
+.post-content h3 { font-size: 1.2rem; }
+.post-content h4 { font-size: 1.05rem; }
+
+.post-content p {
+  margin-bottom: 1.4em;
+}
+
+.post-content a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.post-content a:hover { color: #1d4ed8; }
+
+.post-content strong { font-weight: 700; color: #111827; }
+.post-content em     { font-style: italic; }
+
+/* Lists */
+.post-content ul,
+.post-content ol {
+  margin: 1.25em 0 1.5em 1.5rem;
+  padding: 0;
+}
+.post-content ul { list-style-type: disc; }
+.post-content ol { list-style-type: decimal; }
+.post-content li {
+  margin-bottom: 0.5em;
+  padding-left: 0.25rem;
+}
+.post-content li > ul,
+.post-content li > ol {
+  margin-top: 0.4em;
+  margin-bottom: 0.4em;
+}
+
+/* Blockquote */
+.post-content blockquote {
+  border-left: 4px solid #111827;
+  margin: 2em 0;
+  padding: 1rem 1.5rem;
+  background: #f9fafb;
+  border-radius: 0 0.75rem 0.75rem 0;
+  color: #4b5563;
+  font-style: italic;
+}
+.post-content blockquote p { margin-bottom: 0; }
+
+/* Inline code */
+.post-content code:not(pre code) {
+  background: #f3f4f6;
+  color: #1f2937;
+  padding: 0.15em 0.45em;
+  border-radius: 0.35rem;
+  font-size: 0.88em;
+  font-family: 'Fira Code', 'Cascadia Code', ui-monospace, monospace;
+  font-weight: 500;
+}
+
+/* Code block */
+.post-content pre {
+  background: #111827;
+  color: #e5e7eb;
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.875rem;
+  overflow-x: auto;
+  margin: 1.75em 0;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  font-family: 'Fira Code', 'Cascadia Code', ui-monospace, monospace;
+}
+.post-content pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: inherit;
+  border-radius: 0;
+}
+
+/* Images */
+.post-content img {
+  max-width: 100%;
+  border-radius: 0.875rem;
+  margin: 1.75em 0;
+  display: block;
+}
+
+/* Horizontal rule */
+.post-content hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 2.5em 0;
+}
+
+/* Table */
+.post-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.75em 0;
+  font-size: 0.9375rem;
+}
+.post-content th,
+.post-content td {
+  border: 1px solid #e5e7eb;
+  padding: 0.6em 0.9em;
+  text-align: left;
+}
+.post-content th {
+  background: #f9fafb;
+  font-weight: 600;
+  color: #111827;
+}
+.post-content tr:nth-child(even) td { background: #f9fafb; }
+
+/* First element spacing fix */
+.post-content > *:first-child { margin-top: 0; }
+.post-content > *:last-child  { margin-bottom: 0; }
+

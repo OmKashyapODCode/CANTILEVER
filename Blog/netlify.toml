@@ -1,0 +1,19 @@
+# Netlify Configuration File
+# This automates settings when deploying the frontend on Netlify from a Git repository
+
+[build]
+  # Tell Netlify where the frontend code is
+  base = "client"
+  
+  # The build command to run inside the base directory
+  command = "npm run build"
+  
+  # The directory to publish relative to the base directory
+  publish = "dist"
+
+# Redirect rule for single-page applications (React Router)
+# This redirects all URL paths to index.html so React Router can handle client-side routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
