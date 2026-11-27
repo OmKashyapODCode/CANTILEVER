@@ -13,7 +13,7 @@ This repository contains the projects completed during the **1-Month Web Develop
 ## Internship Details
 
 - **Role:** Web Development Intern
-- **Duration:** 1 Month (Starting June 1, 2026)
+- **Duration:** 2 Month (Starting June 1, 2026)
 - **Format:** Remote
 - **Status:** All deliverables completed and deployed.
 
