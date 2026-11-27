@@ -1,6 +1,6 @@
 # CantiLever Web Development Internship Projects
 
-This repository contains the projects completed during the **1-Month Web Development Internship** at **CantiLever** (June 2026).
+This repository contains the projects completed during the **2-Month Web Development Internship** at **CantiLever** (June 2026).
 
 ---
 
